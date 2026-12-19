@@ -74,3 +74,16 @@ Only approved high-level descriptions and deliberately synthetic examples should
 ## License and affiliation
 
 No open-source license has been assigned to the production application through this case study. Obtain the necessary permissions before distributing implementation code or binaries, and review the licenses of any third-party components. This is not an official SAP product or an SAP-endorsed project.
+## Application Screenshots
+
+### Main Interface
+
+![Main Interface](docs/screenshots/01-main-interface.png)
+
+### Data Validation
+
+![Data Validation](docs/screenshots/03-data-validation.png)
+
+### Workflow Result
+
+![Workflow Result](docs/screenshots/05-workflow-result.png)
