@@ -1,6 +1,6 @@
 # SAP Financial Workflow Automation
 
-A portfolio case study of a Python desktop application for SAP ZFI51 registration-fee and insurance workflows.
+A portfolio case study of a Python desktop application for SAP financial and insurance workflows.
 
 ## Repository status
 
